@@ -1,0 +1,17 @@
+{
+  "name": "mimo-voice-reader",
+  "version": "1.0.0",
+  "description": "基于MIMO-V2.5-TTS的文字阅读器",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && node server.js",
+    "client": "cd frontend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "devDependencies": {},
+  "author": "",
+  "license": "MIT"
+}
